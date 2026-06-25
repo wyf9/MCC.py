@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
+from typing import Any
 
 import pytest
 
@@ -11,7 +12,7 @@ from tests.helpers.fake_transport import create_fake_transport_factory, flush
 FIXTURES_DIR = Path(__file__).resolve().parent.parent / "fixtures" / "protocol"
 
 
-def _load_fixture(name: str) -> list[dict[str, object]]:
+def _load_fixture(name: str) -> list[dict[str, Any]]:
     return json.loads((FIXTURES_DIR / name).read_text(encoding="utf-8"))
 
 
@@ -22,7 +23,7 @@ async def test_parses_event_payload_shapes_from_replay_fixture() -> None:
         {"url": "ws://127.0.0.1:8043/", "web_socket_factory": harness.factory},
     )
 
-    observed: dict[str, object] = {}
+    observed: dict[str, Any] = {}
     client.on("OnChatPublic", lambda payload: observed.__setitem__("OnChatPublic", payload))
     client.on(
         "OnInternalCommand", lambda payload: observed.__setitem__("OnInternalCommand", payload)
@@ -73,9 +74,9 @@ async def test_parses_captured_live_mcc_envelopes() -> None:
         {"url": "ws://127.0.0.1:8043/", "web_socket_factory": harness.factory},
     )
 
-    ws_responses: list[object] = []
-    mcc_responses: list[object] = []
-    raw_chat: dict[str, object] = {}
+    ws_responses: list[Any] = []
+    mcc_responses: list[Any] = []
+    raw_chat: dict[str, Any] = {}
 
     client.on("OnWsCommandResponse", lambda payload: ws_responses.append(payload))
     client.on("OnMccCommandResponse", lambda payload: mcc_responses.append(payload))

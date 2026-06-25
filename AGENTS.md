@@ -9,7 +9,7 @@ Python port of MCC.js — the typed WebSocket SDK for the Minecraft Console Clie
 - Async runtime: `asyncio`.
 - WebSocket library: `websockets>=13.0` (runtime dependency).
 - Build backend: `hatchling` (src layout, `src/mcc/`).
-- Dev tooling: `pytest>=8` + `pytest-asyncio>=0.24` (asyncio_mode = "auto"), `ruff>=0.8` (lint + format, line-length 100), `mypy>=1.13` (strict).
+- Dev tooling: `pytest>=8` + `pytest-asyncio>=0.24` (asyncio_mode = "auto"), `ruff>=0.8` (lint + format, line-length 100), `ty` (type check, Astral).
 
 ## Common commands
 
@@ -17,7 +17,7 @@ Python port of MCC.js — the typed WebSocket SDK for the Minecraft Console Clie
 - `uv run pytest` — run the test suite.
 - `uv run ruff check src tests` — lint.
 - `uv run ruff format src tests` — format.
-- `uv run mypy src/mcc` — type check.
+- `uv run ty check src/mcc` — type check (also `uv run ty check src tests` to include tests).
 - `uv build` — build sdist + wheel into `dist/`.
 
 ## Project structure
@@ -60,12 +60,12 @@ Other files at the repo root: `pyproject.toml`, `LICENSE`, `README.md`, `AGENTS.
 - 不写 summary 文件。
 - 保持忠实于 MCC.js typed SDK 行为；不引入新功能。
 - 代码无注释（除非不可避免）。
-- snake_case 命名；每个模块顶部 `from __future__ import annotations`；ruff line-length 100；mypy strict。
+- snake_case 命名；每个模块顶部 `from __future__ import annotations`；ruff line-length 100；`ty` type check。
 - README/docs 用简体中文（代码标识符与技术术语保留英文）；本文件（AGENTS.md）用英文以便 agent 阅读。
 
 ## License note
 
-`LGPL-3.0-only`. Upstream MCC.js `package.json` declares `LGPL-2.0-only`, but the shipped `LICENSE.md` file actually contains the LGPL-3.0 text (a discrepancy). For MCC.py: the LICENSE file copies the upstream LGPL-3.0 text verbatim, and `pyproject.toml` declares `license = "LGPL-3.0-only"` to match the actual file. The maintainer should decide whether to align the declaration upstream or here.
+`LGPL-3.0-only`. Upstream MCC.js `package.json` declares `LGPL-2.0-only`, but the shipped `LICENSE.md` file actually contains the LGPL-3.0 text (a discrepancy). MCC.py adopts LGPL-3.0: the `LICENSE` file copies the upstream LGPL-3.0 text verbatim, and `pyproject.toml` declares `license = "LGPL-3.0-only"`.
 
 ## Links
 

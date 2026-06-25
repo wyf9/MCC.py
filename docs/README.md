@@ -85,6 +85,6 @@ payload = await client.wait_for("OnMccCommandResponse", timeout_ms=5000)
 ```bash
 uv run ruff check src tests
 uv run pytest
-uv run mypy src/mcc
+uv run ty check src/mcc
 uv build
 ```

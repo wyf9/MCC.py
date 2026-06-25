@@ -6,6 +6,7 @@ import pytest
 
 from mcc.client import MccClient
 from tests.helpers.fake_transport import (
+    FakeTransport,
     ManualTimerApi,
     create_fake_transport_factory,
     flush,
@@ -14,7 +15,7 @@ from tests.helpers.fake_transport import (
 )
 
 
-async def _complete_handshake(transport: object, auth_frame: dict[str, object]) -> None:
+async def _complete_handshake(transport: FakeTransport, auth_frame: dict[str, object]) -> None:
     transport.receive(
         make_envelope(
             "OnWsCommandResponse",

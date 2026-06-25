@@ -1,5 +1,7 @@
 # MCC.py
 
+[English](README.en.md) | **简体中文**
+
 > ⚠️ 实验性项目：正在开发中，尚未发布到 PyPI，请从源码安装。
 
 MCC.py 是 [MCC.js](https://github.com/milutinke/MCC.js) 的 Python 移植版 —— 面向 Minecraft Console Client (MCC) WebSocket 机器人的类型化 asyncio WebSocket SDK。
@@ -18,7 +20,7 @@ MCC.py 是 [MCC.js](https://github.com/milutinke/MCC.js) 的 Python 移植版 �
 
 ## MCC 端配置
 
-配置并加载 MCC 的 WebSocket 机器人：
+配置并加载 MCC 的 WebSocket 机器人。此步骤在 MCC 本体（一个 C# 程序）中执行，因此代码为 C# —— MCC.py 是通过 WebSocket 连接到该机器人的客户端，不参与此配置步骤：
 
 ```csharp
 MCC.LoadBot(new WebSocketBot("127.0.0.1", 8043, "CHANGE_THIS_PASSWORD"));
@@ -109,4 +111,4 @@ asyncio.run(main())
 
 ## 许可证
 
-`LGPL-3.0-only`。上游 MCC.js 的 `package.json` 声明为 `LGPL-2.0-only`，但其仓库中实际发布的 `LICENSE.md` 文件内容为 LGPL-3.0 正文（存在不一致）。本项目沿用上游 LICENSE 文件的实际文本（LGPL-3.0），并在 `pyproject.toml` 中声明 `LGPL-3.0-only`，由维护者决定后续是否对齐声明。
+`LGPL-3.0-only`。上游 MCC.js 的 `package.json` 声明为 `LGPL-2.0-only`，但其仓库中实际发布的 `LICENSE.md` 文件内容为 LGPL-3.0 正文（存在不一致）。本项目采用 LGPL-3.0：`LICENSE` 文件为 LGPL-3.0 全文，`pyproject.toml` 声明 `license = "LGPL-3.0-only"`。

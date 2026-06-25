@@ -24,7 +24,7 @@ def expect_json_object(value: object, context: str) -> JsonObject:
             f"Expected {context} to be a JSON object.",
             json.dumps(value),
         )
-    return value
+    return cast(JsonObject, value)
 
 
 def expect_string(value: object, context: str, raw: str) -> str:
