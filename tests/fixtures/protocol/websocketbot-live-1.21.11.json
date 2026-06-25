@@ -1,0 +1,26 @@
+[
+  {
+    "event": "OnWsCommandResponse",
+    "data": "{\"success\":true,\"requestId\":\"6b87c1fe-c8f3-4d3d-808d-13371c02c6d2\",\"message\":\"Authenticated\"}"
+  },
+  {
+    "event": "OnWsCommandResponse",
+    "data": "{\"success\":true,\"requestId\":\"d77cdb71-b9a6-4a01-b9aa-65a85130c671\"}"
+  },
+  {
+    "event": "OnWsCommandResponse",
+    "data": "{\"success\":true,\"requestId\":\"7635dbb5-04f8-44f7-94d7-b795f6006d02\",\"message\":\"{\\u0022username\\u0022:\\u0022CursorBot\\u0022}\"}"
+  },
+  {
+    "event": "OnWsCommandResponse",
+    "data": "{\"success\":true,\"requestId\":\"a1eb6f47-5c68-42ac-bc48-4bf960d4fde4\",\"message\":\"{\\u0022protocolVersion\\u0022:774}\"}"
+  },
+  {
+    "event": "OnMccCommandResponse",
+    "data": "{\"command\":\"help\",\"status\":\"Done\",\"result\":\"\"}"
+  },
+  {
+    "event": "OnChatRaw",
+    "data": "{\"text\":\"* CursorBot mcc_js_probe_1774466700445\",\"json\":\"mcc_js_probe_1774466700445\"}"
+  }
+]

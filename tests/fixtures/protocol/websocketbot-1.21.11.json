@@ -1,0 +1,46 @@
+[
+  {
+    "event": "OnWsCommandResponse",
+    "data": "{\"success\":true,\"requestId\":\"req-get-username\",\"message\":\"{\\\"username\\\":\\\"CursorBot\\\"}\"}"
+  },
+  {
+    "event": "OnMccCommandResponse",
+    "data": "{\"command\":\"help\",\"status\":\"Done\",\"result\":\"\"}"
+  },
+  {
+    "event": "OnChatPublic",
+    "data": "{\"sender\":\"PlayerName\",\"message\":\"Hello world\",\"rawText\":\"<PlayerName> Hello world\"}"
+  },
+  {
+    "event": "OnInternalCommand",
+    "data": "{\"commandName\":\"move\",\"commandParams\":\"north\",\"result\":{\"status\":\"Done\",\"result\":\"\"}}"
+  },
+  {
+    "event": "OnHeldItemChange",
+    "data": "{\"slot\":4}"
+  },
+  {
+    "event": "OnExplosion",
+    "data": "{\"location\":{\"x\":10,\"y\":64,\"z\":-20},\"strength\":4,\"recordcount\":12}"
+  },
+  {
+    "event": "OnMapData",
+    "data": "{\"mapId\":1,\"scale\":0,\"trackingPosition\":true,\"locked\":false,\"icons\":[],\"columnsUpdated\":128,\"rowsUpdated\":128,\"mapColumnX\":0,\"mapRowZ\":0,\"colors\":\"AQID\"}"
+  },
+  {
+    "event": "OnTitle",
+    "data": "{\"action\":0,\"titleText\":\"Welcome\",\"subtitleText\":\"\",\"actionBarText\":\"\",\"fadeIn\":10,\"stay\":70,\"fadeOut\":20,\"json\":\"{}\"}"
+  },
+  {
+    "event": "OnUpdateScore",
+    "data": "{\"entityName\":\"CursorBot\",\"action\":0,\"objectiveName\":\"health\",\"objectiveDisplayName\":\"Health\",\"value\":20,\"numberFormat\":0}"
+  },
+  {
+    "event": "OnNetworkPacket",
+    "data": "{\"packetID\":42,\"data\":\"AAE=\",\"isLogin\":false,\"isInbound\":true}"
+  },
+  {
+    "event": "OnWsConnectionClose",
+    "data": "N/A"
+  }
+]
